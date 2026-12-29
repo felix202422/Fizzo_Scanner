@@ -1,0 +1,82 @@
+name: Bug Report
+description: Report a crash, scanning issue, UI glitch, or unexpected behavior in Fizzo Scanner.
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug in **Fizzo Scanner**! Please fill out the details below so we can reproduce and fix it quickly.
+        For security vulnerabilities, please follow [`SECURITY.md`](../../SECURITY.md) instead of opening a public issue.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug Description
+      description: A clear and concise description of what happened.
+      placeholder: When tapping the Hover Scanner orb and selecting a QR code...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected Area
+      options:
+        - Live Camera Scanner
+        - Gallery Image Scanner
+        - Hover Scanner (Floating Overlay)
+        - QR Code Studio (Create)
+        - Scan Result & Actions
+        - History & CSV Export
+        - Settings & Themes
+        - Localization / Translations
+        - Build / Gradle
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: List the exact steps to trigger this bug.
+      placeholder: |
+        1. Open Fizzo Scanner
+        2. Tap '...'
+        3. Observe '...'
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: Device Model & Android Version
+      placeholder: e.g., Pixel 8, Android 15 (API 35)
+    validations:
+      required: true
+
+  - type: input
+    id: app_version
+    attributes:
+      label: App Version
+      placeholder: e.g., 1.0 (versionCode 1)
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or Screenshots
+      description: Paste any relevant Logcat output or drag-and-drop screenshots here.
+      render: shell
+    validations:
+      required: false

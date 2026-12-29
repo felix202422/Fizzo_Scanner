@@ -1,0 +1,6 @@
+{
+  "name": "Fizzo_Scanner",
+  "description": "Smart QR & barcode scanner for Android. Scan, read, save, and share codes with camera or gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

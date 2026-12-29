@@ -1,0 +1,59 @@
+name: Feature Request
+description: Suggest a new feature, scan format enhancement, language, or UI improvement.
+title: "[Feature]: "
+labels: ["enhancement", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea to make **Fizzo Scanner** even better? We'd love to hear it!
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature Summary
+      description: Describe the feature or enhancement you'd like to see.
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Motivation
+      description: What user need or pain point does this solve?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Related Area
+      options:
+        - Live Camera Scanner
+        - Gallery Image Scanner
+        - Hover Scanner (Floating Overlay)
+        - QR Code Studio (Create)
+        - Scan Result & Actions
+        - History & CSV Export
+        - Settings & Themes
+        - Localization / Translations
+        - Accessibility
+        - Documentation / CI
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Have you tried or considered any workarounds?
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: contribution
+    attributes:
+      label: Willingness to Contribute
+      options:
+        - label: I would like to help implement this feature via a pull request.
